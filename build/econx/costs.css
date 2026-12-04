@@ -1,0 +1,9 @@
+/* costs: price line, amber contribution band */
+.costs-pline{stroke:var(--pc);stroke-width:1.8}
+.costs-pbg{fill:var(--pc)}
+.costs-ptxt{fill:var(--surface);font-family:var(--mono);font-size:10.5px}
+.costs-dot{fill:var(--pc);stroke:var(--surface);stroke-width:2}
+.costs-band{fill:var(--dx-atc,#8A6116);fill-opacity:.28}
+.costs-blab{fill:var(--ink);font-size:9.5px}
+.costs-c-atc{fill:var(--dx-atc,#8A6116)}
+.costs-spot{fill:var(--ink);font-size:10.5px}

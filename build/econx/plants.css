@@ -1,0 +1,10 @@
+/* plants: bars for profit by number of plants */
+.plants-c-atc{fill:var(--dx-atc,#8A6116)}
+.plants-bar{cursor:pointer}
+.plants-bar rect{fill:none;stroke:var(--ink-3);stroke-width:1;stroke-dasharray:3 3}
+.plants-bar.seen rect{fill:var(--dx-profit,#2A6A46);fill-opacity:.35;stroke:var(--dx-profit,#2A6A46);stroke-dasharray:none}
+.plants-bar.now rect{fill-opacity:.75;stroke-width:2;stroke:var(--pc)}
+.plants-bar.now:not(.seen) rect{stroke-dasharray:none}
+.plants-ac{fill:var(--dx-atc,#8A6116);stroke:var(--surface);stroke-width:2}
+.plants-mc{fill:var(--dx-mc,#A8452A);stroke:var(--surface);stroke-width:1.5}
+.plants-alab{fill:var(--dx-atc,#8A6116)}

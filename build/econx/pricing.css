@@ -1,0 +1,4 @@
+/* pricing: zone label colours */
+.pricing-c-cs{fill:var(--dx-cs,#2E4C8F)}
+.pricing-c-pi{fill:var(--dx-profit,#2A6A46)}
+.pricing-feez{fill-opacity:.32}

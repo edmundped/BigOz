@@ -1,0 +1,12 @@
+/* demand: event card, prediction buttons, next button */
+[data-econx="demand"] .dm-card{padding:11px 13px;border-radius:12px;background:var(--raised);border:1px solid var(--line)}
+[data-econx="demand"] .dm-k{font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--ink-3);text-transform:uppercase}
+[data-econx="demand"] .dm-ev{margin:4px 0 0;font-size:15px;line-height:1.4;color:var(--ink);font-weight:600}
+[data-econx="demand"] .dm-pick button{min-width:0}
+[data-econx="demand"] .dm-pick button:disabled{opacity:.55}
+[data-econx="demand"] .dm-pick button.dm-right{opacity:1;border-color:var(--ok);background:var(--ok-bg);color:var(--ok)}
+[data-econx="demand"] .dm-pick button.dm-wrong{opacity:1;border-color:var(--no);background:var(--no-bg);color:var(--no)}
+[data-econx="demand"] .dm-pt{fill:var(--dx-demand,var(--pc));stroke:var(--surface);stroke-width:2}
+[data-econx="demand"] .dm-from{fill:none;stroke:var(--ink-3);stroke-width:1.5;stroke-dasharray:2 2}
+[data-econx="demand"] .dm-next{display:block;width:100%;min-height:44px;margin-top:10px;border-radius:10px;border:1.5px solid var(--pc);background:var(--pc);color:var(--surface);font-weight:650;font-size:14px}
+[data-econx="demand"] .dm-next[hidden]{display:none}

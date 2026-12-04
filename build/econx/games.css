@@ -1,0 +1,29 @@
+/* games explorer (pt_games) */
+.games-pane[hidden]{display:none}
+.games-ask{font-size:14px;line-height:1.45;font-weight:600;color:var(--ink);margin:12px 0 8px;min-height:40px}
+.games-cell{cursor:pointer;outline:none}
+.games-cell rect{fill:var(--surface);stroke:var(--line-2);stroke-width:1.2}
+.games-cell:focus-visible rect{stroke:var(--focus);stroke-width:2.5}
+.games-cell.nash rect{fill:color-mix(in srgb,var(--pc) 16%,var(--surface));stroke:var(--pc);stroke-width:2.2}
+.games-cell.coop rect{fill:color-mix(in srgb,var(--dx-profit,#2A6A46) 10%,var(--surface));stroke:var(--dx-profit,#2A6A46);stroke-dasharray:5 4;stroke-width:1.5}
+.games-pc{fill:var(--dx-mc,#A8452A);font-family:var(--mono);font-size:20px;font-weight:700}
+.games-pp{fill:var(--dx-demand,#2E4C8F);font-family:var(--mono);font-size:20px;font-weight:700}
+.games-comma{fill:var(--ink-3);font-family:var(--mono);font-size:18px}
+.games-st{fill:var(--gold,#B8860B);font-size:17px}
+.games-cpc{fill:var(--dx-mc,#A8452A)}.games-cpp{fill:var(--dx-demand,#2E4C8F)}
+.games-line{fill:none;stroke:var(--pc);stroke-width:2.2;stroke-dasharray:6 4}
+@media (prefers-reduced-motion:no-preference){.games-cell.shake{animation:gshake .35s ease}}
+@keyframes gshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.games-tools{display:flex;justify-content:flex-end;margin-top:6px}
+.games-reset{min-height:44px;padding:0 12px;font-size:13.5px;font-weight:650;color:var(--pc);background:none;border:1px solid var(--line-2);border-radius:10px}
+.games-bk{fill:var(--dx-profit,#2A6A46);opacity:.75}.games-bc{fill:var(--dx-mc,#A8452A);opacity:.75}
+.games-bv{font-family:var(--mono);font-size:11px;font-weight:700;fill:var(--ink)}
+.games-coin.H{fill:color-mix(in srgb,var(--dx-profit,#2A6A46) 30%,var(--surface));stroke:var(--dx-profit,#2A6A46)}
+.games-coin.L{fill:color-mix(in srgb,var(--dx-mc,#A8452A) 30%,var(--surface));stroke:var(--dx-mc,#A8452A)}
+.games-ct{font-family:var(--mono);font-size:10px;font-weight:700;fill:var(--ink)}
+.games-br{fill:none;stroke:var(--line-2);stroke-width:2}
+.games-br.on{stroke:var(--pc);stroke-width:4;stroke-linecap:round}
+.games-node{fill:var(--ink)}
+.games-bl{font-family:var(--sans);font-size:11px;fill:var(--ink-2)}
+.games-leaf{font-family:var(--mono);font-size:13px;fill:var(--ink-3)}
+.games-leaf.on{fill:var(--ink);font-weight:700}

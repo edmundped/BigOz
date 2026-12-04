@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Big Oz",
+  "short_name": "Big Oz",
+  "description": "Big Oz: interactive study for resources, incentives and market failures, managerial finance and an economics warm-up. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F5F1",
+  "theme_color": "#7A1F2E",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Economics warm-up", "short_name": "Warm-up", "url": "./#econprep", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Managerial Finance", "short_name": "Finance", "url": "./#finance", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

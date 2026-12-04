@@ -1,0 +1,8 @@
+/* crs_instruments: two firms' marginal abatement cost */
+[data-econx="crs_instruments"] .xi-a{fill:none;stroke:var(--dx-supply,#1C6B63);stroke-width:2.4}
+[data-econx="crs_instruments"] .xi-b{fill:none;stroke:var(--dx-demand,#2E4C8F);stroke-width:2.4}
+[data-econx="crs_instruments"] .xi-c-a{fill:var(--dx-supply,#1C6B63)}
+[data-econx="crs_instruments"] .xi-c-b{fill:var(--dx-demand,#2E4C8F)}
+[data-econx="crs_instruments"] .xi-za{fill:var(--dx-supply,#1C6B63);fill-opacity:.2}
+[data-econx="crs_instruments"] .xi-zb{fill:var(--dx-demand,#2E4C8F);fill-opacity:.2}
+[data-econx="crs_instruments"] .xi-tax{stroke-width:1.8;stroke-dasharray:5 3}

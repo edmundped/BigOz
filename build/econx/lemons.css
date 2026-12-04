@@ -1,0 +1,15 @@
+/* lemons: car icons and markers */
+.lemons-car{transition:fill .25s,opacity .25s}
+.lemons-car.on{fill:var(--dx-demand,#2E4C8F);stroke:none}
+.lemons-car.mech{fill:var(--dx-supply,#1C6B63);stroke:none}
+.lemons-car.off{fill:none;stroke:var(--ink-3);stroke-width:.9;opacity:.55}
+.lemons-k-on{fill:var(--dx-demand,#2E4C8F)}
+.lemons-k-off{fill:none;stroke:var(--ink-3);stroke-width:.8}
+.lemons-pline{stroke:var(--dx-mc,#A8452A);stroke-width:1.6}
+.lemons-plab{fill:var(--dx-mc,#A8452A)}
+.lemons-tri.lemons-avg-m{fill:var(--ink-2)}
+.lemons-tri.lemons-pay-m{fill:var(--dx-demand,#2E4C8F)}
+.lemons-path{fill:none;stroke:var(--dx-mc,#A8452A);stroke-width:2}
+.lemons-dot{fill:var(--surface);stroke:var(--dx-mc,#A8452A);stroke-width:2}
+.lemons-dot.now{fill:var(--dx-mc,#A8452A)}
+.econx-seg button.lemons-next:disabled{opacity:.65}

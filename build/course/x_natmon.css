@@ -1,0 +1,6 @@
+[data-econx="crs_natmon"] .nm-acl{fill:var(--dx-atc,#8A6116)}
+[data-econx="crs_natmon"] .nm-mk{fill:var(--ink-2)}
+[data-econx="crs_natmon"] .nm-mt{font-family:var(--sans);font-size:10.5px;font-weight:700;fill:var(--ink-2)}
+[data-econx="crs_natmon"] .nm-note{font-size:12.5px;line-height:1.45;color:var(--ink-3);margin:8px 0 0}
+[data-econx="crs_natmon"] .econx-read b.up{color:var(--ok)}
+[data-econx="crs_natmon"] .econx-read b.down{color:var(--no)}

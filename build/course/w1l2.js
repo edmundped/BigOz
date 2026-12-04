@@ -1,0 +1,141 @@
+CRS_MODULES.push({
+  id:"w1l2", week:"w1", order:2, kind:"lecture",
+  n:"Lecture 2", t:"Market power and government intervention", src:"Lecture 2 slides",
+  mins:25,
+  goal:"Decide when one dominant firm should be regulated, unbundled or policed by competition law, and back the choice with numbers.",
+  outcomes:[
+    "Explain why sunk costs and scale economies create firms with significant market power",
+    "Analyse a natural monopoly and compare monopoly, marginal cost and average cost pricing",
+    "Compare the main ways of regulating network utilities: rate of return, price cap and benchmarking",
+    "Describe the competition policy toolkit: cartels, abuse of dominance, merger control and state aid",
+    "Apply the HHI to screen a merger",
+    "Evaluate how Ghana (ECG, PURC) and South Africa (Eskom, NERSA) regulate electricity"
+  ],
+  cards:[
+    {k:"idea", h:"Significant market power", p:"The lecture opens with one question: when one firm serves the whole market, should government **break it up, regulate it, own it or leave it alone**?\n\nA firm has **significant market power (SMP)** when it can raise price, cut output or slow innovation and still keep its customers. It comes from three sources:\n\n**Large sunk costs**: money you cannot recover on exit, such as a grid. **Economies of scale**: average cost keeps falling, so one big firm undercuts small ones. **Network effects and switching costs**: customers stay because everyone else is there.\n\nMarket power is not illegal. Policy targets how it is gained, used or entrenched."},
+    {k:"mcq", q:"A new firm could build a second national gas pipeline but would lose most of the money if it later left the market. Which source of market power protects the incumbent?", a:["Network effects","Large sunk costs","Switching costs","Collusion"], c:1, e:"Spending that cannot be recovered on exit is a sunk cost. Entrants fear being stranded, so they stay out."},
+    {k:"idea", h:"Natural monopoly", p:"A **natural monopoly** exists when one firm is the cheapest way to serve the whole market. The cost structure is **high fixed cost, low marginal cost**, so average cost falls over the whole range of demand.\n\nThe slide's example: total cost = 1,200 + 20Q and demand P = 100 − Q (Q in GWh). Marginal cost is 20. Average cost is 20 + 1,200/Q, which keeps falling as Q grows.\n\nTwo firms would each pay the 1,200 fixed cost. That wastes money, so one firm is efficient. But one firm left alone will price like a monopolist. The regulator's job is to choose the price."},
+    {k:"eg", h:"Worked example: three ways to price", problem:"Cost = 1,200 + 20Q, demand P = 100 − Q, so MR = 100 − 2Q and MC = 20. Compare the three pricing options on the slide.", steps:[
+      ["A. Unregulated","Set MR = MC: 100 − 2Q = 20, so Q = 40 and P = 60. Profit = (60 − 20) × 40 − 1,200 = 400."],
+      ["A's lost value","The efficient output is where P = MC, at Q = 80. Deadweight loss = ½ × (80 − 40) × (60 − 20) = 800."],
+      ["B. Average cost","Set P = AC: 100 − Q = 20 + 1,200/Q, so Q² − 80Q + 1,200 = 0. Take Q = 60 (the larger root), so P = 40. Profit = 0."],
+      ["B's lost value","Deadweight loss = ½ × (80 − 60) × (40 − 20) = 200. Customers pay the fixed cost through the tariff."],
+      ["C. Marginal cost","Set P = MC = 20, so Q = 80. No deadweight loss, but revenue covers only the variable cost. The firm loses 1,200."],
+      ["Verdict","C needs a 1,200 subsidy from taxpayers. Regulators mostly aim for B: cost-reflective tariffs."]
+    ]},
+    {k:"explore", x:"crs_natmon"},
+    {k:"calc", q:"Practice (different numbers from the slides): a water utility has total cost 1,000 + 10Q and demand P = 80 − Q. What is the break-even (average cost) price?", ans:30, tol:0.5, unit:"", steps:[
+      ["Set P = AC","80 − Q = 10 + 1,000/Q"],
+      ["Multiply by Q","80Q − Q² = 10Q + 1,000, so Q² − 70Q + 1,000 = 0"],
+      ["Solve","Q = (70 ± √(4,900 − 4,000)) ÷ 2 = (70 ± 30) ÷ 2, so Q = 50 or Q = 20"],
+      ["Pick the larger Q","Q = 50 serves more customers, so P = 80 − 50 = 30"],
+      ["Check","AC = 10 + 1,000 ÷ 50 = 30. Revenue 30 × 50 = 1,500 equals cost 1,000 + 500."],
+      ["Compare","Marginal cost pricing (P = 10) would need a subsidy equal to the fixed cost, 1,000."]
+    ], e:"Average cost pricing: P = 30 and Q = 50; the firm just breaks even."},
+    {k:"order", prompt:"Put the electricity value chain in order, from power plant to customer.", items:["Generation: power plants (hydro, thermal, solar)","Transmission: the high-voltage national grid","Distribution: local wires to homes and firms","Retail supply: metering, billing and customer service"], why:"Power is made, moved in bulk over the grid, carried on local wires, then metered and billed. The middle two stages are the wires: natural monopolies."},
+    {k:"sort", prompt:"Drag each part of the power sector into the right box.", bins:[["comp","Potentially competitive"],["mono","Natural monopoly"]], items:[
+      {t:"A new solar farm selling to the grid", bin:"comp", why:"Generation: many plants can compete to supply power."},
+      {t:"Bui hydro dam", bin:"comp", why:"A power plant. Generation can be opened to rivals such as IPPs."},
+      {t:"GRIDCo's high-voltage lines", bin:"mono", why:"Transmission: a second national grid would duplicate huge sunk costs."},
+      {t:"Local wires on your street", bin:"mono", why:"Distribution: one set of wires serves a street most cheaply."},
+      {t:"Metering, billing and customer service", bin:"comp", why:"Retail supply can, in principle, have rival suppliers using the same wires."},
+      {t:"NTCSA's national grid in South Africa", bin:"mono", why:"Transmission: the grid stays a monopoly even after unbundling."},
+      {t:"An independent power producer's gas plant", bin:"comp", why:"IPPs are the competitive entry the slides describe in generation."}
+    ]},
+    {k:"ghana", h:"Ghana's power chain and its regulators", p:"In Ghana, **generation** comes from VRA, Bui Power and independent power producers (IPPs). **GRIDCo** runs the national grid. **ECG**, NEDCo and Enclave Power run distribution, and retail is bundled with it.\n\nECG is the state-owned distributor for southern Ghana. It buys bulk power from VRA and IPPs. Its core problems: high technical and commercial losses, weak collections, tariffs below cost recovery and arrears to generators.\n\n**PURC** sets tariffs and service quality. The **Energy Commission** handles licences and technical standards."},
+    {k:"mcq", q:"What is the policy logic of unbundling the electricity value chain?", a:["Sell every part to one private owner","Bring competition where it can work and regulate the wires that stay a monopoly","Merge generation and distribution to cut costs","Remove all regulators once prices are set"], c:1, e:"Generation and retail can be competitive; transmission and distribution remain natural monopolies, so they are regulated."},
+    {k:"ghana", h:"South Africa: Eskom, NTCSA and NERSA", p:"**Eskom** is a state-owned, vertically integrated utility. It supplies most of South Africa's power, mainly from coal, with private renewables added. Its problems: ageing plant, severe load shedding (worst in 2023), heavy debt needing state relief, and municipal arrears.\n\nThe reform is **unbundling** into generation, transmission and distribution. The **National Transmission Company South Africa (NTCSA)** has run transmission since July 2024. Distribution sits with Eskom and municipalities. Generation is opening to private producers.\n\n**NERSA** regulates Eskom through multi-year decisions on its allowed revenue."},
+    {k:"idea", h:"Four ways to regulate a network utility", p:"**Rate of return (cost of service)**: allowed revenue = operating cost + depreciation + an allowed return on the asset base. Investors feel safe, so networks get built. But there is little reason to cut costs, and a pull to over-invest (**gold-plating**).\n\n**Price cap (RPI − X)**: prices may rise by inflation minus an efficiency factor X, often for five years. The firm keeps its savings, so it strives to be efficient. Risks: cutting quality, and X is hard to set.\n\n**Yardstick competition**: allowed costs follow comparable utilities. **Performance-based**: part of revenue depends on targets such as losses, outages and connections."},
+    {k:"match", prompt:"Match each regulation approach to its main weakness.", pairs:[
+      ["Rate of return","Little reason to cut costs; tendency to gold-plate"],
+      ["Price cap (RPI − X)","Temptation to cut quality; X is hard to set"],
+      ["Yardstick competition","Needs good data and truly comparable utilities"],
+      ["Performance-based regulation","Targets can be gamed; needs credible measurement"]
+    ]},
+    {k:"calc", q:"Practice (different numbers from the slides): a tariff is GH₵ 1.50 per kWh. Inflation is 12% and X = 4%. What is next year's price cap, in GH₵ per kWh?", ans:1.62, tol:0.005, unit:"GH₵", steps:[
+      ["Rule","Next cap = current tariff × (1 + inflation − X)"],
+      ["Plug in","1.50 × (1 + 0.12 − 0.04) = 1.50 × 1.08"],
+      ["Answer","GH₵ 1.62 per kWh"],
+      ["Meaning","The real price falls by 4% a year. If the utility cuts costs faster than that, it keeps the gain."]
+    ], e:"RPI − X: 1.50 × 1.08 = GH₵ 1.62."},
+    {k:"idea", h:"The competition policy toolkit", p:"Outside regulated utilities, competition law has four pillars.\n\n**Cartels and restrictive agreements**: rivals agreeing on prices, output, bids or territories. The question is simply: was there an agreement? It is usually illegal outright.\n\n**Abuse of dominance**: a dominant firm excluding rivals or exploiting customers, for example predatory pricing or a margin squeeze. Does it harm competition, not just competitors?\n\n**Merger control**: deals that would substantially lessen competition. The HHI is the first screen.\n\n**State aid and competitive neutrality**: state support that favours selected firms, such as bailouts or cheap credit."},
+    {k:"eg", h:"Worked example: the slide's bank merger", problem:"Six banks have retail shares of 25, 20, 18, 15, 12 and 10 per cent (illustrative). Banks E (12%) and F (10%) propose to merge. Apply the HHI screen.", steps:[
+      ["HHI before","25² + 20² + 18² + 15² + 12² + 10² = 625 + 400 + 324 + 225 + 144 + 100 = 1,818"],
+      ["HHI after","E and F become one bank with 22%: 625 + 400 + 324 + 225 + 484 = 2,058"],
+      ["Shortcut","ΔHHI = 2 × 12 × 10 = 240, and 1,818 + 240 = 2,058"],
+      ["Screen","Post-merger HHI above 1,800 and an increase above 100 points (US Merger Guidelines, 2023)"],
+      ["Result","Both tests are met, so the merger is presumed to lessen competition."],
+      ["Next step","The banks must rebut this with evidence on entry, efficiencies or a failing firm."]
+    ]},
+    {k:"explore", x:"crs_hhimerge"},
+    {k:"calc", q:"Practice (illustrative): five cement firms have shares of 30, 25, 20, 15 and 10 per cent. The 15% and 10% firms merge. What is the post-merger HHI?", ans:2550, tol:0, unit:"", steps:[
+      ["HHI before","30² + 25² + 20² + 15² + 10² = 900 + 625 + 400 + 225 + 100 = 2,250"],
+      ["Increase","ΔHHI = 2 × 15 × 10 = 300"],
+      ["HHI after","2,250 + 300 = 2,550 (check: 900 + 625 + 400 + 25² = 2,550)"],
+      ["Screen","Above 1,800 and up by more than 100: presumed to lessen competition."]
+    ], e:"Post-merger HHI = 2,550, a rise of 300."},
+    {k:"idea", h:"Cartels: what helps them, what breaks them", p:"Collusion is easier with **few firms and high entry barriers**, a **homogeneous product** (cement, fuel, sugar, fertiliser), **transparent prices and frequent small sales** so cheating is spotted fast, and similar costs, stable demand and trade associations where rivals meet.\n\nCartels break through **leniency programmes**, where the first member to confess gets immunity. Entry, imports, powerful buyers and demand shocks also tempt members to cheat. So do **dawn raids**, fines linked to turnover and personal liability for executives.\n\nIn the slide's words, leniency makes confessing ‘the dominant strategy’."},
+    {k:"explore", x:"crs_leniency"},
+    {k:"mcq", q:"Why does a leniency programme make a cartel less stable?", a:["It lowers the fine for every member equally","It lets the cartel register its prices legally","Only the first to confess is immune, so each member fears being second and rushes to report","It bans trade associations"], c:2, e:"Immunity for the first confessor turns the prisoner's dilemma against the cartel: confessing becomes each member's best move."},
+    {k:"idea", h:"State aid: why subsidies are a competition issue", p:"**State aid** is an advantage the state gives, from public money, to selected firms, which distorts competition. Examples: grants, cheap loans, guarantees, tax holidays, debt write-offs and under-priced inputs.\n\nThe test is the **market economy investor principle**: would a private investor have put in the money on the same terms? If not, it is aid.\n\nAid can be justified when it corrects a market failure, such as R&D spillovers or environmental benefits, in the least distorting way. In Africa, repeated bailouts of utilities and national airlines soften budget constraints and deter private entrants."},
+    {k:"ghana", h:"Competition law across Africa", p:"South Africa's **Competition Commission and Tribunal** form a mature regime; merger review includes public interest tests such as jobs. Kenya and Nigeria enforce actively, including in digital markets.\n\n**Ghana has no general competition law yet.** A draft bill has been pending for about two decades. Sector regulators (NCA, PURC, Bank of Ghana, NIC) fill part of the gap.\n\nRegionally, COMESA runs supranational merger control and ECOWAS's ERCA is building capacity. The **AfCFTA Protocol on Competition Policy** was adopted in 2023, with a continental body targeted by 2028."},
+    {k:"truefalse", items:[
+      {s:"Having market power is illegal in itself.", v:false, why:"Policy targets how power is obtained, used or entrenched, not its existence."},
+      {s:"Under marginal cost pricing, a natural monopoly needs a subsidy to cover its fixed cost.", v:true, why:"P = MC covers only variable cost; in the slide's case the loss is 1,200."},
+      {s:"A rate-of-return regulator gives the utility a strong reason to cut costs.", v:false, why:"Costs are passed through, so the incentive is weak, and over-investment is rewarded."},
+      {s:"The market economy investor principle asks whether a private investor would have made the same deal.", v:true, why:"If not, the support counts as state aid."},
+      {s:"A merger that raises the HHI from 1,500 to 1,580 is presumed harmful under the slide's screen.", v:false, why:"Post-merger HHI is not above 1,800, so it passes this first screen."},
+      {s:"Homogeneous products and transparent prices make collusion easier.", v:true, why:"Cheating is quickly spotted, so members can police the deal."}
+    ]},
+    {k:"reflect", q:"Return to the lecture's question for ECG: break it up, regulate it, own it or leave it alone? Which part of the value chain would you treat differently, and why?", hint:"Use the value-chain slide and the three-pricing-options table."},
+    {k:"bridge", p:"This lecture sets up Case Analysis 1 on ECG and Eskom as natural monopolies. Session 4 returns to regulation with political economy: capture, rent seeking and government failure. Session 8 goes deeper into competition law: cartels, abuse of dominance and merger control. Session 5 revisits cartels in non-renewable resources."}
+  ],
+  flash:[
+    {f:"Significant market power (SMP)", b:"The ability to raise price, cut output or slow innovation without losing customers to rivals."},
+    {f:"Sunk cost", b:"Spending that cannot be recovered on exit, such as a grid, pipeline or fibre backbone. Entrants fear being stranded."},
+    {f:"Economies of scale", b:"Average cost keeps falling as output rises, so one large firm can undercut several small ones."},
+    {f:"Network effects and switching costs", b:"Customers stay because everyone else is there, or because moving is costly. Both lock in an incumbent."},
+    {f:"Natural monopoly", b:"One firm is the cheapest way to serve the market: high fixed cost, low marginal cost, and average cost falling over the whole range of demand."},
+    {f:"Slide example: unregulated monopoly", b:"Cost 1,200 + 20Q, demand P = 100 − Q: Q = 40, P = 60, profit 400, deadweight loss 800."},
+    {f:"Slide example: average cost pricing", b:"P = AC gives Q = 60, P = 40. The firm breaks even; deadweight loss 200. Customers pay the fixed cost through the tariff."},
+    {f:"Slide example: marginal cost pricing", b:"P = MC = 20, Q = 80. Efficient (no deadweight loss), but the firm loses its 1,200 fixed cost and needs a subsidy."},
+    {f:"Why regulators aim for average cost pricing", b:"Cost-reflective tariffs let the firm break even without a subsidy, with only a small deadweight loss. Risk: weak pressure to cut costs."},
+    {f:"Unbundling", b:"Splitting the value chain: open generation and retail to competition, and regulate the wires (transmission, distribution) that remain monopolies."},
+    {f:"Ghana's power chain", b:"Generation: VRA, Bui Power, IPPs. Transmission: GRIDCo. Distribution: ECG, NEDCo, Enclave Power. Regulators: PURC (tariffs) and Energy Commission (licences)."},
+    {f:"South Africa's power chain", b:"Eskom (mostly coal) plus private renewables; NTCSA runs transmission from July 2024; Eskom and municipalities distribute; NERSA regulates."},
+    {f:"Rate of return regulation", b:"Allowed revenue = operating cost + depreciation + allowed return × asset base. Networks get built, but costs are not squeezed and over-investment (gold-plating) is rewarded."},
+    {f:"Price cap (RPI − X)", b:"Prices may rise by inflation minus an efficiency factor X, often for five years. The firm keeps savings. Risks: quality cuts, hard to set X."},
+    {f:"Yardstick competition", b:"Allowed costs are based on comparable utilities. Mimics competition where none exists, but needs good data and truly comparable firms."},
+    {f:"Performance-based regulation", b:"Part of revenue depends on targets such as losses, outages and connections. Aligns the utility with customers; targets can be gamed."},
+    {f:"PURC's method for ECG", b:"Multi-year major tariff reviews with quarterly automatic adjustments."},
+    {f:"Four pillars of competition policy", b:"Cartels and restrictive agreements; abuse of dominance; merger control; state aid and competitive neutrality."},
+    {f:"HHI", b:"The sum of squared market shares (in %). A merger of shares a and b raises it by 2ab."},
+    {f:"Merger screen on the slide", b:"Presumed to lessen competition if the post-merger HHI is above 1,800 and the increase is above 100 points (US Merger Guidelines, 2023)."},
+    {f:"Conditions that help collusion", b:"Few firms, high entry barriers, homogeneous product, transparent prices, frequent small sales, similar costs, stable demand, trade associations."},
+    {f:"Leniency programme", b:"The first cartel member to confess gets immunity. Each member fears being second, so confessing becomes the dominant strategy."},
+    {f:"What else breaks cartels", b:"Entry, imports, powerful buyers, demand shocks that tempt cheating, dawn raids, turnover-linked fines and personal liability for executives."},
+    {f:"State aid", b:"An advantage from public resources to selected firms that distorts competition: grants, cheap loans, guarantees, tax holidays, debt write-offs."},
+    {f:"Market economy investor principle", b:"Would a private investor have provided the money on the same terms? If not, it is state aid."},
+    {f:"Ghana's competition law gap", b:"No general competition law; a draft bill has been pending for about two decades. Sector regulators (NCA, PURC, Bank of Ghana, NIC) fill part of the gap."}
+  ],
+  quiz:[
+    {i:"q_w1l2_01", q:"Which statement about market power matches the lecture?", a:["Any firm with market power breaks the law","Market power is legal in itself; policy targets how it is obtained, used or entrenched","Only state-owned firms can hold market power","Market power always lowers prices through scale"], c:1, e:"The slide says market power is not illegal in itself.", L:1},
+    {i:"q_w1l2_02", q:"Which cost structure defines a natural monopoly?", a:["Low fixed cost, rising marginal cost","High fixed cost, high marginal cost","High fixed cost, low marginal cost, so average cost falls over all relevant output","Zero fixed cost and constant average cost"], c:2, e:"With high fixed and low marginal cost, average cost keeps falling, so one firm serves the market most cheaply.", L:1},
+    {i:"q_w1l2_03", q:"In the slide's example (cost 1,200 + 20Q, demand P = 100 − Q), what are the unregulated monopoly price and profit?", a:["P = 60, profit 400","P = 40, profit 0","P = 60, profit 1,600","P = 20, profit −1,200"], c:0, e:"MR = MC gives Q = 40, P = 60; profit = 40 × 40 − 1,200 = 400.", L:2},
+    {i:"q_w1l2_04", q:"In the same example, what is the deadweight loss under average cost pricing?", a:["800","0","1,200","200"], c:3, e:"½ × (80 − 60) × (40 − 20) = 200.", L:2},
+    {i:"q_w1l2_05", q:"Under marginal cost pricing in the slide's example, who pays the 1,200 fixed cost?", a:["Customers, through a monopoly margin","Taxpayers, through a subsidy from the budget","Generators, through arrears","Nobody: the firm earns a profit"], c:1, e:"P = MC = 20 covers only variable cost, so the 1,200 fixed cost needs a subsidy.", L:2},
+    {i:"q_w1l2_06", q:"Which two stages of the electricity value chain are natural monopolies?", a:["Generation and retail supply","Generation and transmission","Transmission and distribution","Distribution and retail supply"], c:2, e:"The wires, both the national grid and local networks, are natural monopolies.", L:1},
+    {i:"q_w1l2_07", q:"In Ghana, which body runs the national high-voltage transmission grid?", a:["ECG","PURC","VRA","GRIDCo"], c:3, e:"GRIDCo runs transmission; ECG distributes; VRA generates; PURC regulates tariffs.", L:1},
+    {i:"q_w1l2_08", q:"What changed in South Africa's transmission from July 2024, according to the slides?", a:["NTCSA took over transmission as part of Eskom's unbundling","NERSA began generating power","Municipalities took over the national grid","Eskom stopped generating power"], c:0, e:"The National Transmission Company South Africa runs transmission from July 2024.", L:1},
+    {i:"q_w1l2_09", q:"Which regulation approach rewards over-investment, known as gold-plating?", a:["Price cap (RPI − X)","Rate of return","Yardstick competition","Leniency"], c:1, e:"Revenue includes a return on the asset base, so a bigger asset base earns more.", L:2},
+    {i:"q_w1l2_10", q:"A tariff is GH₵ 0.80 per kWh, inflation is 20% and X = 5%. What is next year's RPI − X cap?", a:["GH₵ 0.96","GH₵ 0.84","GH₵ 0.92","GH₵ 1.00"], c:2, e:"0.80 × (1 + 0.20 − 0.05) = 0.80 × 1.15 = GH₵ 0.92.", L:2},
+    {i:"q_w1l2_11", q:"Why does a price cap give a stronger incentive to cut costs than rate of return?", a:["The firm keeps any savings made during the cap period","Costs are automatically passed through to customers","The regulator sets prices equal to marginal cost","It removes the need for quality rules"], c:0, e:"Under a fixed cap, lower costs mean higher profit for the firm until the next review.", L:2},
+    {i:"q_w1l2_12", q:"Which pillar of competition policy asks: was there an agreement between rivals?", a:["Merger control","Abuse of dominance","Cartels and restrictive agreements","State aid"], c:2, e:"Cartel cases turn on proving an agreement on prices, output, bids or territories.", L:1},
+    {i:"q_w1l2_13", q:"Four firms have shares of 40, 30, 20 and 10 per cent (illustrative). The 20% and 10% firms merge. Under the slide's screen, what happens?", a:["Passes: the increase is below 100","Presumed harmful: HHI goes from 3,000 to 3,400","Passes: the HHI falls after the merger","Presumed harmful: HHI goes from 1,800 to 2,200"], c:1, e:"Before: 1,600 + 900 + 400 + 100 = 3,000. ΔHHI = 2 × 20 × 10 = 400, so after = 3,400: above 1,800 and up by more than 100.", L:3},
+    {i:"q_w1l2_14", q:"Two mergers each create a 30% firm in a market with HHI 1,358: one joins 20% and 10%, the other 15% and 15%. Why do they differ on the screen?", a:["They do not differ: same combined share, same HHI","ΔHHI = 2ab, so 15 × 15 adds 450 (to 1,808) while 20 × 10 adds 400 (to 1,758)","Smaller firms always add more to the HHI","The screen only looks at the largest firm"], c:1, e:"The increase depends on the product of the two shares, not just their sum.", L:3},
+    {i:"q_w1l2_15", q:"Which condition makes a cartel harder to sustain?", a:["A homogeneous product","Transparent prices","Powerful buyers and easy imports","Stable demand"], c:2, e:"Entry, imports and powerful buyers break cartels; the other three make collusion easier.", L:2},
+    {i:"q_w1l2_16", q:"How does a leniency programme use the prisoner's dilemma against a cartel?", a:["It makes staying silent the dominant strategy","It guarantees all members a lower fine","It lets members share information legally","It gives immunity only to the first to confess, so confessing becomes each member's best move"], c:3, e:"Each member fears the other will confess first and leave it with the full fine.", L:3},
+    {i:"q_w1l2_17", q:"A government lends a state airline money at 2% when no private bank would lend below 18%. Under the market economy investor principle, this is:", a:["Not aid, because the loan will be repaid","State aid, because a private investor would not offer those terms","Merger control","Abuse of dominance"], c:1, e:"Support on terms no private investor would give counts as state aid.", L:2},
+    {i:"q_w1l2_18", q:"Which statement about Ghana's competition regime is correct, according to the slides?", a:["Ghana has had a general competition authority since 2010","Ghana relies only on COMESA for merger control","PURC reviews all mergers in Ghana","Ghana has no general competition law; sector regulators such as NCA, PURC, Bank of Ghana and NIC fill part of the gap"], c:3, e:"A draft competition bill has been pending for about two decades.", L:1}
+  ]
+});

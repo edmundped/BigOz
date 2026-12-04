@@ -1,0 +1,11 @@
+/* margin: profit hill, profit bar, dots */
+[data-econx="margin"] .mg-zero{stroke:var(--ink-3);stroke-width:1}
+[data-econx="margin"] .mg-hill{fill:none;stroke:var(--dx-profit,#2A6A46);stroke-width:2.2;stroke-linecap:round}
+[data-econx="margin"] .mg-bar{stroke-width:6;stroke-opacity:.45}
+[data-econx="margin"] .mg-bar.pos{stroke:var(--dx-profit,#2A6A46)}
+[data-econx="margin"] .mg-bar.neg{stroke:var(--dx-loss,#9A3324)}
+[data-econx="margin"] .mg-peak{fill:var(--dx-revenue,#8A6116)}
+[data-econx="margin"] .mg-pdot{fill:var(--dx-profit,#2A6A46);stroke:var(--surface);stroke-width:2}
+[data-econx="margin"] .mg-ddot{fill:var(--surface);stroke:var(--dx-demand,var(--pc));stroke-width:2}
+[data-econx="margin"] .mg-c-tr{fill:var(--dx-revenue,#8A6116)}
+[data-econx="margin"] .mg-c-pi{fill:var(--dx-profit,#2A6A46)}

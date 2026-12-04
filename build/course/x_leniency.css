@@ -1,0 +1,15 @@
+[data-econx="crs_leniency"] .ln-cell rect{fill:var(--surface);stroke:var(--line-2);stroke-width:1.2;transition:fill .2s,stroke .2s}
+[data-econx="crs_leniency"] .ln-cell.nash rect{fill:color-mix(in srgb,var(--pc) 16%,var(--surface));stroke:var(--pc);stroke-width:2.2}
+[data-econx="crs_leniency"] .ln-cell.weak rect{stroke:var(--pc);stroke-dasharray:4 3;stroke-width:1.4}
+[data-econx="crs_leniency"] .ln-py{fill:var(--dx-mc,#A8452A);font-family:var(--mono);font-size:15px;font-weight:700}
+[data-econx="crs_leniency"] .ln-pr{fill:var(--dx-demand,#2E4C8F);font-family:var(--mono);font-size:15px;font-weight:700}
+[data-econx="crs_leniency"] .ln-cm{fill:var(--ink-3);font-family:var(--mono);font-size:14px}
+[data-econx="crs_leniency"] .ln-st{font-size:12px}
+[data-econx="crs_leniency"] .ln-st.sy{fill:var(--dx-mc,#A8452A)}
+[data-econx="crs_leniency"] .ln-st.sr{fill:var(--dx-demand,#2E4C8F)}
+[data-econx="crs_leniency"] .ln-cy{fill:var(--dx-mc,#A8452A)}
+[data-econx="crs_leniency"] .ln-cr{fill:var(--dx-demand,#2E4C8F)}
+[data-econx="crs_leniency"] .econx-read b{font-size:14px}
+[data-econx="crs_leniency"] .econx-read b.hold{color:var(--no)}
+[data-econx="crs_leniency"] .econx-read b.brk{color:var(--ok)}
+[data-econx="crs_leniency"] .ln-note{font-size:12.5px;line-height:1.45;color:var(--ink-3);margin:8px 0 0}

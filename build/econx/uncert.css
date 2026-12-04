@@ -1,0 +1,22 @@
+/* pt_uncert explorer: decision tree */
+.uc-stem,.uc-br line{stroke:var(--ink-3);stroke-width:1.4}
+.uc-br .uc-cut{fill:none;stroke:var(--no);stroke-width:1.6;display:none}
+.uc-br.on line{stroke:var(--pc);stroke-width:2.6}
+.uc-br.rej line{opacity:.35}
+.uc-br.rej .uc-cut{display:inline}
+.uc-sq{fill:var(--surface);stroke:var(--ink);stroke-width:1.6}
+.uc-ch{fill:var(--surface);stroke:var(--ink);stroke-width:1.6}
+.uc-bl{fill:var(--ink-2);font-family:var(--sans);font-size:10px;font-weight:600}
+.uc-post{fill:var(--dx-supply,#1C6B63);font-family:var(--sans);font-size:9.5px;font-weight:700}
+.uc-nv{fill:var(--pc);font-family:var(--mono);font-size:10px;font-weight:700}
+.uc-end{fill:var(--ink-3);font-family:var(--sans);font-size:10px}
+.uc-end.on,.uc-br.on+.uc-end{fill:var(--ink)}
+.uc-area{fill:var(--dx-profit,#2A6A46);fill-opacity:.16;stroke:none}
+.uc-curve{fill:none;stroke:var(--dx-profit,#2A6A46);stroke-width:2.2;stroke-linejoin:round}
+.econx-read .uc-v{font-size:22px}
+.econx-read span:has(.uc-v){min-width:100%}
+.uc-play{display:flex;gap:10px;align-items:flex-start;margin-top:12px}
+.uc-go{flex:0 0 auto;min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid var(--pc);background:color-mix(in srgb,var(--pc) 10%,transparent);color:var(--pc);font-size:13px;font-weight:650}
+.uc-go:active{transform:scale(.98)}
+.uc-out{margin:0;font-size:13px;line-height:1.45;color:var(--ink-2)}
+.uc-out b{color:var(--ink)}

@@ -1,0 +1,12 @@
+/* crs_ecgloss explorer */
+[data-econx="crs_ecgloss"] .eg-b-lost{fill:var(--dx-loss,#9A3324);fill-opacity:.55}
+[data-econx="crs_ecgloss"] .eg-b-unpaid{fill:var(--dx-atc,#8A6116);fill-opacity:.4}
+[data-econx="crs_ecgloss"] .eg-b-paid{fill:var(--dx-profit,#2A6A46);fill-opacity:.4}
+[data-econx="crs_ecgloss"] .eg-bt{font-family:var(--mono);font-size:10px;font-weight:700;fill:var(--ink)}
+[data-econx="crs_ecgloss"] .eg-key{font-family:var(--sans);font-size:10px;fill:var(--ink-2)}
+[data-econx="crs_ecgloss"] .eg-k-lost{fill:var(--dx-loss,#9A3324);fill-opacity:.7}
+[data-econx="crs_ecgloss"] .eg-k-unpaid{fill:var(--dx-atc,#8A6116);fill-opacity:.6}
+[data-econx="crs_ecgloss"] .eg-k-paid{fill:var(--dx-profit,#2A6A46);fill-opacity:.6}
+[data-econx="crs_ecgloss"] .eg-tg{fill:none;stroke:var(--dx-demand,var(--pc));stroke-width:2;stroke-dasharray:5 4}
+[data-econx="crs_ecgloss"] .eg-plab{font-weight:700;fill:var(--ink)}
+[data-econx="crs_ecgloss"] .eg-note{font-size:12px;line-height:1.4;color:var(--ink-3);margin:6px 0 0}

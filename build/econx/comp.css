@@ -1,0 +1,9 @@
+/* comp explorer (pt_comp) */
+.comp-z-tot{fill:var(--dx-profit,#2A6A46);fill-opacity:.2}
+.comp-box{fill:none;stroke:var(--ink-3);stroke-width:1.2;stroke-dasharray:4 3}
+.comp-fee{stroke:var(--ink);stroke-width:2.2}
+.comp-dot{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.comp-ask{font-size:14px;line-height:1.45;color:var(--ink);font-weight:600;margin:12px 0 0}
+.comp-locked .econx-ctrl{opacity:.45}
+.comp-locked .comp-fh{opacity:.35}
+.comp-pane[hidden]{display:none}
